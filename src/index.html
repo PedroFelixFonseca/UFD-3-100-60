@@ -8,7 +8,21 @@
   </head>
   <body>
     <h1>Hello world</h1>
-
-    <script src="js/main.js" type="module"></script>
+    <div id="hero">
+      <img src="#" alt="Hero image">
+      <span class="carrousel"></span>
+    </div>
+    <section class="articles">
+      <h2>Articles</h2>
+      <include "components/big-card.html"  image="images/1.jpg" title="Title 1" date="il y a 2 heures" />
+      <include "components/card.html"  image="images/1.jpg" title="Title 1" date="il y a 1 jour" />
+      <include "components/card.html"  image="images/2.jpg" title="Title 2" date="il y a 2 jours" />
+      <include "components/card.html"  image="images/3.jpg" title="Title 3" date="il y a 14 jours" />
+    </section>
+    <section class="cartegories">
+      <h2>Catégories</h2>
+    </section>
+    <include "components/footer.html" />
+  <script src="js/main.js" type="module"></script>
   </body>
 </html>
