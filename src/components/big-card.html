@@ -1,7 +1,6 @@
-
     <article>
-        <img src="{{ image }}" alt="{{ title }}">
+        <img src="{{ image }}" alt="{{ alt }}">
         <h3>{{ title }}</h3>
         <p>{{ date }}</p>
-        <include "components/label.html"  content=Sabotage />
+        <div class="label-list"><include src="components/label.html"  locals='{"content":"Sabotage"}' ></include></div>
     </article>

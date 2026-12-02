@@ -12,17 +12,24 @@
       <img src="#" alt="Hero image">
       <span class="carrousel"></span>
     </div>
-    <section class="articles">
+    <!-- <section class="articles">
       <h2>Articles</h2>
-      <include "components/big-card.html"  image="images/1.jpg" title="Title 1" date="il y a 2 heures" />
-      <include "components/card.html"  image="images/1.jpg" title="Title 1" date="il y a 1 jour" />
-      <include "components/card.html"  image="images/2.jpg" title="Title 2" date="il y a 2 jours" />
-      <include "components/card.html"  image="images/3.jpg" title="Title 3" date="il y a 14 jours" />
-    </section>
-    <section class="cartegories">
+      <include src="components/big-card.html"  locals='{"image":"#", "alt":"Alt text 1", "title":"Title 1", "date":"il y a 2 heures"}' ></include>
+      <include src="components/card.html"  locals='{"image":"#", "alt":"Alt text 1", "title":"Title 1", "date":"il y a 1 jour"}' ></include>
+      <include src="components/card.html"  locals='{"image":"#", "alt":"Alt text 2", "title":"Title 2", "date":"il y a 2 jours"}' ></include>
+      <include src="components/card.html"  locals='{"image":"#", "alt":"Alt text 3", "title":"Title 3", "date":"il y a 14 jours"}' ></include>
+    </section> -->
+    <section class="categories">
       <h2>Catégories</h2>
+      <div class="category-list">
+      <include src="components/categories.html"  locals='{"category":"Sabotage", "color": "var(--colors-red-700)"}' ></include>
+      <include src="components/categories.html"  locals='{"category": "Culture", "color": "var(--colors-pink)"}' ></include>
+      <include src="components/categories.html"  locals='{"category":"Environnement", "color": "var(--colors-green)"}' ></include>
+      <include src="components/categories.html"  locals='{"category":"Santé", "color": "var(--colors-red-300)"}' ></include>
+      <include src="components/categories.html"  locals='{"category":"Politique", "color": "var(--colors-yellow)"}' ></include>
+      </div>
     </section>
-    <include "components/footer.html" />
+    <include src="components/footer.html" ></include> 
   <script src="js/main.js" type="module"></script>
   </body>
 </html>

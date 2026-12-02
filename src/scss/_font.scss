@@ -1,28 +1,32 @@
 :root{
     --article-title-font: 'PalmaFizzyHeavy', sans-serif;
     --article-text-font: 'NeueMontrealText', sans-serif;
+
 }
 
 @font-face {
     font-family: 'PalmaFizzyHeavy';
-    src: url('../fonts/PPPalma-FizzyHeavy.woff2') format('woff2'),
-         
+    src: url('../fonts/PPPalma-FizzyHeavy.woff2') format('woff2')
 }
 
-@font-face {
+@font-face { 
     font-family: 'NeueMontrealText';
-    src: url('../fonts/PPNeueMontrealText-Book.woff2') format('woff2'),
-         
+    src: url('../fonts/PPNeueMontrealText-Book.woff2') format('woff2')
 }
 
 @font-face {
     font-family: 'NeueMontrealMono';
-    src: url('../fonts/PPNeueMontrealMono-Regular.woff2') format('woff2'),
-         
+    src: url('../fonts/PPNeueMontrealMono-Regular.woff2') format('woff2')
 }
 
 @font-face {
-    font-family: 'Miniature';
-    src: url('../fonts/OTMiniature-RegularItalic.woff2') format('woff2'),
-         
+    font-family: 'MiniatureRegular';
+    src: url('../fonts/OTMiniature-RegularItalic.woff2') format('woff2')
 }
+
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: MiniatureRegular, sans-serif;
+    font-weight: normal;
+}
+
