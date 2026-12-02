@@ -1,0 +1,29 @@
+footer{
+    background-color: var(--primary-black);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.footer-nav{
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+.footer-nav-button{
+    text-decoration: none;
+    background-color: var(--primary-white);
+    color: var(--primary-black);
+    font-family: 'PalmaFizzyHeavy', sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+    
+}
+.socials{
+    font-family: 'Brands', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;   
+}

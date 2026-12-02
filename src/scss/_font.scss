@@ -24,9 +24,16 @@
     src: url('../fonts/OTMiniature-RegularItalic.woff2') format('woff2')
 }
 
-
-h1, h2, h3, h4, h5, h6 {
-    font-family: MiniatureRegular, sans-serif;
-    font-weight: normal;
+@font-face {
+    font-family: 'Brands';
+    src: url('../fonts/FontAwesome7Brands.woff2') format('woff2')
 }
 
+.section-title {
+    color: var(--Primary-black);
+    font-family: "PalmaFizzyHeavy", sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: normal;
+    letter-spacing: -0.09rem;
+}
