@@ -5,10 +5,18 @@
 }
 
 a {
+  text-decoration: none;
   color: inherit;
 }
 
 img,
 video {
   display: block;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-decoration: none;
 }

@@ -1,0 +1,23 @@
+.section-title {
+    color: var(--Primary-black);
+    font-family: "PalmaFizzyHeavy", sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: normal;
+    letter-spacing: -0.09rem;
+}
+
+.more-button {
+    color: var(--Primary-black, #282828);
+    font-family: "PalmaFizzyHeavy", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.0375rem;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: auto;
+    text-decoration-thickness: 20%;
+    text-underline-offset: 11%; 
+    text-align: center;
+    align-self: center;
+}

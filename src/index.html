@@ -7,18 +7,32 @@
     <link rel="stylesheet" href="scss/main.scss" />
   </head>
   <body>
-    <h1>Hello world</h1>
+    <include src="components/header.html" ></include>
     <div id="hero">
-      <img src="#" alt="Hero image">
-      <span class="carrousel"></span>
+      <img src="img/troiscent60_logo_b.png?as=webp" alt="Hero image">
+      <span class="ticker"></span>
     </div>
-    <!-- <section class="articles">
+    <section class="articles">
       <h2 class="section-title">Articles</h2>
-      <include src="components/big-card.html"  locals='{"image":"#", "alt":"Alt text 1", "title":"Title 1", "date":"il y a 2 heures"}' ></include>
-      <include src="components/card.html"  locals='{"image":"#", "alt":"Alt text 1", "title":"Title 1", "date":"il y a 1 jour"}' ></include>
-      <include src="components/card.html"  locals='{"image":"#", "alt":"Alt text 2", "title":"Title 2", "date":"il y a 2 jours"}' ></include>
-      <include src="components/card.html"  locals='{"image":"#", "alt":"Alt text 3", "title":"Title 3", "date":"il y a 14 jours"}' ></include>
-    </section> -->
+      <div class="card">
+      <include src="components/card.html"  locals='{"image":"img/images_article_teddy.png?as=webp", "alt":"Macron aplaudissant Teddy Rinner", 
+      "title":"La macronie reprend son cours avec la présentation de Teddy Rinner aux présidentielles 2027", 
+      "date":"il y a 2 jours"}' ></include>
+      <include src="components/label.html"  locals='{"category":"politique", "color": "var(--colors-yellow)"}' ></include>
+      </div>
+      <div class="card">
+      <include src="components/card.html"  locals='{"image":"img/images_article_teddy.png?as=webp", "alt":"Alt text 2", 
+      "title":"Les forêts près de chez vous ont-elles été récemment rasées ? ", 
+      "date":"il y a 2 jours"}' ></include>
+      <include src="components/label.html"  locals='{"category":"environnement", "color": "var(--colors-green)"}' ></include>
+      </div>
+      <div class="card">
+      <include src="components/card.html"  locals='{"image":"img/images_article_teddy.png?as=webp", "alt":"Alt text 2", 
+      "title":"Faut-il manger les riches pour sauver la France ?", 
+      "date":"il y a 2 jours"}' ></include>
+      <include src="components/label.html"  locals='{"category":"Sabotage", "color": "var(--colors-red-700)"}' ></include>
+      <span class="more-button">Voir plus +</span>
+    </section>
     <section class="categories">
       <h2 class="section-title">Catégories</h2>
       <div class="category-list">
